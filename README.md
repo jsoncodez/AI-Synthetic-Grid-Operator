@@ -1,6 +1,6 @@
 # AI Grid Operator
 
-**CMSC 471 (Artificial Intelligence) final project.** A simulated Maryland-style power grid, run hour by hour over 2023–2026 on real demand and weather data, by four operators: **no AI**, **hill-climbing search**, **deep Q-learning**, and a **hybrid** of the two. Each operator's only lever is opening and closing line breakers. They use it to keep homes powered and lines within their limits, at the lowest cost.
+A simulated Maryland-style power grid, run hour by hour over 2023–2026 on real demand and weather data, by four operators: **no AI**, **hill-climbing search**, **deep Q-learning**, and a **hybrid** of the two. Each operator's only lever is opening and closing line breakers. They use it to keep homes powered and lines within their limits, at the lowest cost.
 
 ![The AI Grid Operator web page: the grid map, live stats and charts](docs/screenshot.png)
 
